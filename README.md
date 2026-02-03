@@ -413,11 +413,7 @@ BPFDoor는 BPF 기술을 교묘하게 악용한 백도어입니다.
 ---
 
 ## 참고 자료
-
-- [PwC BPFDoor Report (2022)](https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf)
-- [eBPF Documentation](https://ebpf.io/)
-- [Cilium/ebpf Go Library](https://github.com/cilium/ebpf)
-- [TC BPF Direct Action](https://qmonnet.github.io/whirl-offload/2020/04/11/tc-bpf-direct-action/)
-
+- [Learning eBPF (Liz Rice)](https://cilium.isovalent.com/hubfs/Learning-eBPF%20-%20Full%20book.pdf)                                                                                                                                                                                                      
+- [learning-ebpf GitHub Repository](https://github.com/lizrice/learning-ebpf)
 ---
 
