@@ -8,7 +8,7 @@
 
 ```bash
 # 컴파일
-clang -O2 -g -target bpf -c src/bpfdoor_defender.c -o bpfdoor_defender.bpf.o
+clang -O2 -g -target bpf -c src/bpfdoor_defender.bpf.c -o bpfdoor_defender.bpf.o
 
 # XDP attach
 sudo ip link set dev eth0 xdp obj bpfdoor_defender.bpf.o sec xdp
